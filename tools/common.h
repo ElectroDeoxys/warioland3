@@ -145,23 +145,4 @@ void write_u8(const char *filename, uint8_t *data, size_t size) {
 	xfclose(f);
 }
 
-uint32_t read_png_width(const char *filename) {
-	FILE *f = xfopen(filename, 'r');
-	uint8_t header[16] = {0};
-	xfread(header, sizeof(header), filename, f);
-	static uint8_t expected_header[16] = {
-		0x89, 'P', 'N', 'G', '\r', '\n', 0x1A, '\n', // signature
-		0, 0, 0, 13,                                 // IHDR chunk length
-		'I', 'H', 'D', 'R',                          // IHDR chunk type
-	};
-	if (memcmp(header, expected_header, sizeof(header))) {
-		xfclose(f);
-		error_exit("Not a valid PNG file: \"%s\"\n", filename);
-	}
-	uint8_t bytes[4] = {0};
-	xfread(bytes, sizeof(bytes), filename, f);
-	xfclose(f);
-	return (bytes[0] << 24) | (bytes[1] << 16) | (bytes[2] << 8) | bytes[3];
-}
-
 #endif // GUARD_COMMON_H

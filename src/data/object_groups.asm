@@ -27,10 +27,10 @@ ObjectGroup1:
 	dw BeamBotData
 	dw NULL
 
-INCLUDE "gfx/pals/silky.pal"
-INCLUDE "gfx/pals/count_richtertoffen.pal"
-INCLUDE "gfx/pals/doughnuteer.pal"
-INCLUDE "gfx/pals/beam_bot.pal"
+INCBIN "gfx/objects/regular/silky.gbcpal"
+INCBIN "gfx/objects/regular/count_richtertoffen.gbcpal"
+INCBIN "gfx/objects/regular/doughnuteer.gbcpal"
+INCBIN "gfx/objects/regular/beam_bot.gbcpal"
 
 ObjectGroup2:
 	db $00 ; GFX bank offset
@@ -46,10 +46,10 @@ ObjectGroup2:
 	dw TorchData
 	dw NULL
 
-INCLUDE "gfx/pals/spearhead.pal"
-INCLUDE "gfx/pals/blue_bird.pal"
-INCLUDE "gfx/pals/futamogu1.pal"
-INCLUDE "gfx/pals/torch.pal"
+INCBIN "gfx/objects/regular/spearhead.gbcpal"
+INCBIN "gfx/objects/regular/bird.gbcpal"
+INCBIN "gfx/objects/regular/futamogu.gbcpal"
+INCBIN "gfx/objects/regular/torch.gbcpal"
 
 ObjectGroup3:
 	db $00 ; GFX bank offset
@@ -65,10 +65,10 @@ ObjectGroup3:
 	dw OmodonmekaData
 	dw NULL
 
-INCLUDE "gfx/pals/silky.pal"
-INCLUDE "gfx/pals/count_richtertoffen.pal"
+INCBIN "gfx/objects/regular/silky.gbcpal"
+INCBIN "gfx/objects/regular/count_richtertoffen.gbcpal"
 INCLUDE "gfx/pals/clear_gate.pal"
-INCLUDE "gfx/pals/omodonmeka.pal"
+INCBIN "gfx/objects/regular/omodonmeka.gbcpal"
 
 ObjectGroup4:
 	db $00 ; GFX bank offset
@@ -86,8 +86,8 @@ ObjectGroup4:
 
 INCLUDE "gfx/pals/dummy.pal"
 INCLUDE "gfx/pals/webber1.pal"
-INCLUDE "gfx/pals/omodon.pal"
-INCLUDE "gfx/pals/omodonmeka.pal"
+INCBIN "gfx/objects/regular/omodon.gbcpal"
+INCBIN "gfx/objects/regular/omodonmeka.gbcpal"
 
 ObjectGroup5:
 	db $00 ; GFX bank offset
@@ -105,8 +105,8 @@ ObjectGroup5:
 
 INCLUDE "gfx/pals/dummy.pal"
 INCLUDE "gfx/pals/webber1.pal"
-INCLUDE "gfx/pals/omodon.pal"
-INCLUDE "gfx/pals/omodonmeka.pal"
+INCBIN "gfx/objects/regular/omodon.gbcpal"
+INCBIN "gfx/objects/regular/omodonmeka.gbcpal"
 
 ObjectGroup6:
 	db $00 ; GFX bank offset
@@ -124,7 +124,7 @@ ObjectGroup6:
 	dw NULL
 
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/kushimushi.pal"
+INCBIN "gfx/objects/regular/kushimushi.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
 INCLUDE "gfx/pals/dummy.pal"
 
@@ -139,7 +139,7 @@ ObjectGroup7:
 	dw MizuuoData
 	dw NULL
 
-INCLUDE "gfx/pals/mizuuo.pal"
+INCBIN "gfx/objects/regular/mizuuo.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
 INCLUDE "gfx/pals/dummy.pal"
 INCLUDE "gfx/pals/dummy.pal"
@@ -160,8 +160,8 @@ ObjectGroup8:
 	dw NULL
 
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/kushimushi.pal"
-INCLUDE "gfx/pals/big_leaf.pal"
+INCBIN "gfx/objects/regular/kushimushi.gbcpal"
+INCBIN "gfx/objects/regular/big_leaf.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
 
 ObjectGroup9:
@@ -177,9 +177,9 @@ ObjectGroup9:
 	dw BigLeafSpawnerData
 	dw NULL
 
-INCLUDE "gfx/pals/mizuuo.pal"
+INCBIN "gfx/objects/regular/mizuuo.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/big_leaf.pal"
+INCBIN "gfx/objects/regular/big_leaf.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
 
 ObjectGroup10:
@@ -195,9 +195,9 @@ ObjectGroup10:
 	dw DoughnuteerData
 	dw NULL
 
-INCLUDE "gfx/pals/silky.pal"
+INCBIN "gfx/objects/regular/silky.gbcpal"
 INCLUDE "gfx/pals/orange_bird.pal"
-INCLUDE "gfx/pals/doughnuteer.pal"
+INCBIN "gfx/objects/regular/doughnuteer.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
 
 ObjectGroup11:
@@ -214,10 +214,10 @@ ObjectGroup11:
 	dw FireBotData
 	dw NULL
 
-INCLUDE "gfx/pals/snake.pal"
-INCLUDE "gfx/pals/para_goom.pal"
-INCLUDE "gfx/pals/doughnuteer.pal"
-INCLUDE "gfx/pals/fire_bot.pal"
+INCBIN "gfx/objects/regular/snake.gbcpal"
+INCBIN "gfx/objects/regular/para_goom.gbcpal"
+INCBIN "gfx/objects/regular/doughnuteer.gbcpal"
+INCBIN "gfx/objects/regular/fire_bot.gbcpal"
 
 ObjectGroup12:
 	db $00 ; GFX bank offset
@@ -233,10 +233,10 @@ ObjectGroup12:
 	dw FireBotData
 	dw NULL
 
-INCLUDE "gfx/pals/snake.pal"
-INCLUDE "gfx/pals/para_goom.pal"
-INCLUDE "gfx/pals/zombie.pal"
-INCLUDE "gfx/pals/fire_bot.pal"
+INCBIN "gfx/objects/regular/snake.gbcpal"
+INCBIN "gfx/objects/regular/para_goom.gbcpal"
+INCBIN "gfx/objects/regular/zombie.gbcpal"
+INCBIN "gfx/objects/regular/fire_bot.gbcpal"
 
 ObjectGroup13:
 	db $00 ; GFX bank offset
@@ -252,10 +252,10 @@ ObjectGroup13:
 	dw SmallLeafData
 	dw NULL
 
-INCLUDE "gfx/pals/spearhead.pal"
+INCBIN "gfx/objects/regular/spearhead.gbcpal"
 INCLUDE "gfx/pals/webber2.pal"
-INCLUDE "gfx/pals/futamogu1.pal"
-INCLUDE "gfx/pals/small_leaf.pal"
+INCBIN "gfx/objects/regular/futamogu.gbcpal"
+INCBIN "gfx/objects/regular/small_leaf.gbcpal"
 
 ObjectGroup14:
 	db $00 ; GFX bank offset
@@ -271,10 +271,10 @@ ObjectGroup14:
 	dw TorchData
 	dw NULL
 
-INCLUDE "gfx/pals/spearhead.pal"
-INCLUDE "gfx/pals/appleby.pal"
-INCLUDE "gfx/pals/futamogu1.pal"
-INCLUDE "gfx/pals/torch.pal"
+INCBIN "gfx/objects/regular/spearhead.gbcpal"
+INCBIN "gfx/objects/regular/appleby.gbcpal"
+INCBIN "gfx/objects/regular/futamogu.gbcpal"
+INCBIN "gfx/objects/regular/torch.gbcpal"
 
 ObjectGroup15:
 	db $00 ; GFX bank offset
@@ -290,10 +290,10 @@ ObjectGroup15:
 	dw Barrel2Data
 	dw NULL
 
-INCLUDE "gfx/pals/prince_froggy1.pal"
-INCLUDE "gfx/pals/hammer_bot.pal"
-INCLUDE "gfx/pals/spear_bot.pal"
-INCLUDE "gfx/pals/barrel.pal"
+INCLUDE "gfx/pals/prince_froggy_alt.pal"
+INCBIN "gfx/objects/regular/hammer_bot.gbcpal"
+INCBIN "gfx/objects/regular/spear_bot.gbcpal"
+INCBIN "gfx/objects/regular/barrel.gbcpal"
 
 ObjectGroup16:
 	db $00 ; GFX bank offset
@@ -310,10 +310,10 @@ ObjectGroup16:
 	dw SeeingEyeDoorData
 	dw NULL
 
-INCLUDE "gfx/pals/mad_scienstein.pal"
-INCLUDE "gfx/pals/para_goom.pal"
-INCLUDE "gfx/pals/futamogu1.pal"
-INCLUDE "gfx/pals/teruteru.pal"
+INCBIN "gfx/objects/regular/mad_scienstein.gbcpal"
+INCBIN "gfx/objects/regular/para_goom.gbcpal"
+INCBIN "gfx/objects/regular/futamogu.gbcpal"
+INCBIN "gfx/objects/regular/teruteru.gbcpal"
 
 ObjectGroup17:
 	db $00 ; GFX bank offset
@@ -329,8 +329,8 @@ ObjectGroup17:
 	dw ClearGate3Data
 	dw NULL
 
-INCLUDE "gfx/pals/spearhead.pal"
-INCLUDE "gfx/pals/pneumo.pal"
+INCBIN "gfx/objects/regular/spearhead.gbcpal"
+INCBIN "gfx/objects/regular/pneumo.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
 INCLUDE "gfx/pals/clear_gate.pal"
 
@@ -349,10 +349,10 @@ ObjectGroup18:
 	dw SeeingEyeDoorData
 	dw NULL
 
-INCLUDE "gfx/pals/mad_scienstein.pal"
-INCLUDE "gfx/pals/para_goom.pal"
+INCBIN "gfx/objects/regular/mad_scienstein.gbcpal"
+INCBIN "gfx/objects/regular/para_goom.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/electric_lamp.pal"
+INCBIN "gfx/objects/regular/electric_lamp.gbcpal"
 
 ObjectGroup19:
 	db $00 ; GFX bank offset
@@ -402,10 +402,10 @@ ObjectGroup21:
 	dw TorchData
 	dw NULL
 
-INCLUDE "gfx/pals/unused_flower.pal"
-INCLUDE "gfx/pals/hammer_bot.pal"
-INCLUDE "gfx/pals/spear_bot.pal"
-INCLUDE "gfx/pals/torch.pal"
+INCBIN "gfx/objects/regular/unused_flower.gbcpal"
+INCBIN "gfx/objects/regular/hammer_bot.gbcpal"
+INCBIN "gfx/objects/regular/spear_bot.gbcpal"
+INCBIN "gfx/objects/regular/torch.gbcpal"
 
 ObjectGroup22:
 	db $00 ; GFX bank offset
@@ -421,9 +421,9 @@ ObjectGroup22:
 	dw DummyObjectData
 	dw NULL
 
-INCLUDE "gfx/pals/spearhead.pal"
+INCBIN "gfx/objects/regular/spearhead.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/hand1.pal"
+INCBIN "gfx/objects/regular/hand.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
 
 ObjectGroup23:
@@ -437,7 +437,7 @@ ObjectGroup23:
 	dw SpearheadData
 	dw NULL
 
-INCLUDE "gfx/pals/spearhead.pal"
+INCBIN "gfx/objects/regular/spearhead.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
 INCLUDE "gfx/pals/dummy.pal"
 INCLUDE "gfx/pals/dummy.pal"
@@ -456,9 +456,9 @@ ObjectGroup24:
 	dw DummyObjectData
 	dw NULL
 
-INCLUDE "gfx/pals/haridama.pal"
+INCBIN "gfx/objects/regular/haridama.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/bubble.pal"
+INCBIN "gfx/objects/regular/bubble.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
 
 ObjectGroup25:
@@ -475,10 +475,10 @@ ObjectGroup25:
 	dw WaterDropData
 	dw NULL
 
-INCLUDE "gfx/pals/spearhead.pal"
+INCBIN "gfx/objects/regular/spearhead.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/kobatto.pal"
-INCLUDE "gfx/pals/water_drop.pal"
+INCBIN "gfx/objects/regular/kobatto.gbcpal"
+INCBIN "gfx/objects/regular/water_drop.gbcpal"
 
 ObjectGroup26:
 	db $00 ; GFX bank offset
@@ -495,10 +495,10 @@ ObjectGroup26:
 	dw FireBotData
 	dw NULL
 
-INCLUDE "gfx/pals/snake.pal"
+INCBIN "gfx/objects/regular/snake.gbcpal"
 INCLUDE "gfx/pals/clear_gate.pal"
-INCLUDE "gfx/pals/cart.pal"
-INCLUDE "gfx/pals/fire_bot.pal"
+INCBIN "gfx/objects/regular/cart.gbcpal"
+INCBIN "gfx/objects/regular/fire_bot.gbcpal"
 
 ObjectGroup27:
 	db $00 ; GFX bank offset
@@ -515,10 +515,10 @@ ObjectGroup27:
 	dw FireBotData
 	dw NULL
 
-INCLUDE "gfx/pals/snake.pal"
+INCBIN "gfx/objects/regular/snake.gbcpal"
 INCLUDE "gfx/pals/clear_gate.pal"
-INCLUDE "gfx/pals/cart.pal"
-INCLUDE "gfx/pals/fire_bot.pal"
+INCBIN "gfx/objects/regular/cart.gbcpal"
+INCBIN "gfx/objects/regular/fire_bot.gbcpal"
 
 ObjectGroup28:
 	db $00 ; GFX bank offset
@@ -535,10 +535,10 @@ ObjectGroup28:
 	dw FireBotData
 	dw NULL
 
-INCLUDE "gfx/pals/snake.pal"
+INCBIN "gfx/objects/regular/snake.gbcpal"
 INCLUDE "gfx/pals/clear_gate.pal"
-INCLUDE "gfx/pals/cart.pal"
-INCLUDE "gfx/pals/fire_bot.pal"
+INCBIN "gfx/objects/regular/cart.gbcpal"
+INCBIN "gfx/objects/regular/fire_bot.gbcpal"
 
 ObjectGroup29:
 	db $00 ; GFX bank offset
@@ -554,9 +554,9 @@ ObjectGroup29:
 	dw CartLeftData
 	dw NULL
 
-INCLUDE "gfx/pals/spearhead.pal"
+INCBIN "gfx/objects/regular/spearhead.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/cart.pal"
+INCBIN "gfx/objects/regular/cart.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
 
 ObjectGroup30:
@@ -575,9 +575,9 @@ ObjectGroup30:
 	dw NULL
 
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/para_goom.pal"
+INCBIN "gfx/objects/regular/para_goom.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/nobiiru.pal"
+INCBIN "gfx/objects/regular/nobiiru.gbcpal"
 
 ObjectGroup31:
 	db $00 ; GFX bank offset
@@ -593,10 +593,10 @@ ObjectGroup31:
 	dw BeamBotData
 	dw NULL
 
-INCLUDE "gfx/pals/silky.pal"
-INCLUDE "gfx/pals/para_goom.pal"
+INCBIN "gfx/objects/regular/silky.gbcpal"
+INCBIN "gfx/objects/regular/para_goom.gbcpal"
 INCLUDE "gfx/pals/clear_gate.pal"
-INCLUDE "gfx/pals/beam_bot.pal"
+INCBIN "gfx/objects/regular/beam_bot.gbcpal"
 
 ObjectGroup32:
 	db $00 ; GFX bank offset
@@ -613,9 +613,9 @@ ObjectGroup32:
 	dw NULL
 
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/appleby.pal"
+INCBIN "gfx/objects/regular/appleby.gbcpal"
 INCLUDE "gfx/pals/clear_gate.pal"
-INCLUDE "gfx/pals/electric_lamp.pal"
+INCBIN "gfx/objects/regular/electric_lamp.gbcpal"
 
 ObjectGroup33:
 	db $00 ; GFX bank offset
@@ -631,7 +631,7 @@ ObjectGroup33:
 	dw NULL
 
 INCLUDE "gfx/pals/robo_mouse.pal"
-INCLUDE "gfx/pals/spear_bot.pal"
+INCBIN "gfx/objects/regular/spear_bot.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
 
 ObjectGroup34:
@@ -649,9 +649,9 @@ ObjectGroup34:
 	dw NULL
 
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/para_goom.pal"
+INCBIN "gfx/objects/regular/para_goom.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/togeba.pal"
+INCBIN "gfx/objects/regular/togeba.gbcpal"
 
 ObjectGroup35:
 	db $00 ; GFX bank offset
@@ -667,10 +667,10 @@ ObjectGroup35:
 	dw BrrrBearData
 	dw NULL
 
-INCLUDE "gfx/pals/haridama.pal"
+INCBIN "gfx/objects/regular/haridama.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/brrr_bear.pal"
+INCBIN "gfx/objects/regular/brrr_bear.gbcpal"
 
 ObjectGroup36:
 	db $00 ; GFX bank offset
@@ -687,10 +687,10 @@ ObjectGroup36:
 	dw NobiiruRightData
 	dw NULL
 
-INCLUDE "gfx/pals/haridama.pal"
+INCBIN "gfx/objects/regular/haridama.gbcpal"
 INCLUDE "gfx/pals/webber2.pal"
-INCLUDE "gfx/pals/bubble.pal"
-INCLUDE "gfx/pals/nobiiru.pal"
+INCBIN "gfx/objects/regular/bubble.gbcpal"
+INCBIN "gfx/objects/regular/nobiiru.gbcpal"
 
 ObjectGroup37:
 	db $00 ; GFX bank offset
@@ -706,10 +706,10 @@ ObjectGroup37:
 	dw OmodonmekaData
 	dw NULL
 
-INCLUDE "gfx/pals/owl.pal"
+INCBIN "gfx/objects/regular/owl.gbcpal"
 INCLUDE "gfx/pals/webber1.pal"
-INCLUDE "gfx/pals/omodon.pal"
-INCLUDE "gfx/pals/omodonmeka.pal"
+INCBIN "gfx/objects/regular/omodon.gbcpal"
+INCBIN "gfx/objects/regular/omodonmeka.gbcpal"
 
 ObjectGroup38:
 	db $00 ; GFX bank offset
@@ -725,10 +725,10 @@ ObjectGroup38:
 	dw OmodonmekaData
 	dw NULL
 
-INCLUDE "gfx/pals/owl.pal"
-INCLUDE "gfx/pals/pneumo.pal"
+INCBIN "gfx/objects/regular/owl.gbcpal"
+INCBIN "gfx/objects/regular/pneumo.gbcpal"
 INCLUDE "gfx/pals/clear_gate.pal"
-INCLUDE "gfx/pals/omodonmeka.pal"
+INCBIN "gfx/objects/regular/omodonmeka.gbcpal"
 
 ObjectGroup39:
 	db $00 ; GFX bank offset
@@ -748,10 +748,10 @@ ObjectGroup39:
 	dw BeamBotData
 	dw NULL
 
-INCLUDE "gfx/pals/spearhead.pal"
-INCLUDE "gfx/pals/para_goom.pal"
-INCLUDE "gfx/pals/zip_line.pal"
-INCLUDE "gfx/pals/beam_bot.pal"
+INCBIN "gfx/objects/regular/spearhead.gbcpal"
+INCBIN "gfx/objects/regular/para_goom.gbcpal"
+INCBIN "gfx/objects/regular/zip_line.gbcpal"
+INCBIN "gfx/objects/regular/beam_bot.gbcpal"
 
 ObjectGroup40:
 	db $00 ; GFX bank offset
@@ -767,10 +767,10 @@ ObjectGroup40:
 	dw FireBotData
 	dw NULL
 
-INCLUDE "gfx/pals/spearhead.pal"
-INCLUDE "gfx/pals/para_goom.pal"
-INCLUDE "gfx/pals/spear_bot.pal"
-INCLUDE "gfx/pals/fire_bot.pal"
+INCBIN "gfx/objects/regular/spearhead.gbcpal"
+INCBIN "gfx/objects/regular/para_goom.gbcpal"
+INCBIN "gfx/objects/regular/spear_bot.gbcpal"
+INCBIN "gfx/objects/regular/fire_bot.gbcpal"
 
 ObjectGroup41:
 	db $04 ; GFX bank offset
@@ -801,10 +801,10 @@ ObjectGroup42:
 	dw FlameBlockTorchData
 	dw NULL
 
-INCLUDE "gfx/pals/stove.pal"
-INCLUDE "gfx/pals/para_goom.pal"
-INCLUDE "gfx/pals/flame_block.pal"
-INCLUDE "gfx/pals/torch.pal"
+INCBIN "gfx/objects/regular/stove.gbcpal"
+INCBIN "gfx/objects/regular/para_goom.gbcpal"
+INCBIN "gfx/objects/regular/flame_block.gbcpal"
+INCBIN "gfx/objects/regular/torch.gbcpal"
 
 ObjectGroup43:
 	db $00 ; GFX bank offset
@@ -820,9 +820,9 @@ ObjectGroup43:
 	dw DummyObjectData
 	dw NULL
 
-INCLUDE "gfx/pals/spearhead.pal"
-INCLUDE "gfx/pals/blue_bird.pal"
-INCLUDE "gfx/pals/kobatto.pal"
+INCBIN "gfx/objects/regular/spearhead.gbcpal"
+INCBIN "gfx/objects/regular/bird.gbcpal"
+INCBIN "gfx/objects/regular/kobatto.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
 
 ObjectGroup44:
@@ -839,8 +839,8 @@ ObjectGroup44:
 	dw NULL
 
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/hammer_bot.pal"
-INCLUDE "gfx/pals/zombie.pal"
+INCBIN "gfx/objects/regular/hammer_bot.gbcpal"
+INCBIN "gfx/objects/regular/zombie.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
 
 ObjectGroup45:
@@ -875,9 +875,9 @@ ObjectGroup46:
 	dw SeeingEyeDoorData
 	dw NULL
 
-INCLUDE "gfx/pals/mad_scienstein.pal"
-INCLUDE "gfx/pals/para_goom.pal"
-INCLUDE "gfx/pals/zombie.pal"
+INCBIN "gfx/objects/regular/mad_scienstein.gbcpal"
+INCBIN "gfx/objects/regular/para_goom.gbcpal"
+INCBIN "gfx/objects/regular/zombie.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
 
 ObjectGroup47:
@@ -906,8 +906,8 @@ ObjectGroup48:
 	dw ParaGoomData
 	dw NULL
 
-INCLUDE "gfx/pals/owl.pal"
-INCLUDE "gfx/pals/para_goom.pal"
+INCBIN "gfx/objects/regular/owl.gbcpal"
+INCBIN "gfx/objects/regular/para_goom.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
 INCLUDE "gfx/pals/dummy.pal"
 
@@ -927,10 +927,10 @@ ObjectGroup49:
 	dw PillarPlatform3Data
 	dw NULL
 
-INCLUDE "gfx/pals/haridama.pal"
-INCLUDE "gfx/pals/para_goom.pal"
-INCLUDE "gfx/pals/futamogu2.pal"
-INCLUDE "gfx/pals/pillar_platform.pal"
+INCBIN "gfx/objects/regular/haridama.gbcpal"
+INCBIN "gfx/objects/regular/para_goom.gbcpal"
+INCLUDE "gfx/pals/futamogu_alt.pal"
+INCBIN "gfx/objects/regular/pillar_platform.gbcpal"
 
 ObjectGroup50:
 	db $00 ; GFX bank offset
@@ -947,9 +947,9 @@ ObjectGroup50:
 	dw NULL
 
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/para_goom.pal"
-INCLUDE "gfx/pals/doughnuteer.pal"
-INCLUDE "gfx/pals/fire_bot.pal"
+INCBIN "gfx/objects/regular/para_goom.gbcpal"
+INCBIN "gfx/objects/regular/doughnuteer.gbcpal"
+INCBIN "gfx/objects/regular/fire_bot.gbcpal"
 
 ObjectGroup51:
 	db $00 ; GFX bank offset
@@ -966,9 +966,9 @@ ObjectGroup51:
 	dw NULL
 
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/para_goom.pal"
-INCLUDE "gfx/pals/zombie.pal"
-INCLUDE "gfx/pals/fire_bot.pal"
+INCBIN "gfx/objects/regular/para_goom.gbcpal"
+INCBIN "gfx/objects/regular/zombie.gbcpal"
+INCBIN "gfx/objects/regular/fire_bot.gbcpal"
 
 ObjectGroup52:
 	db $04 ; GFX bank offset
@@ -998,10 +998,10 @@ ObjectGroup53:
 	dw WaterDropData
 	dw NULL
 
-INCLUDE "gfx/pals/spearhead.pal"
-INCLUDE "gfx/pals/appleby.pal"
-INCLUDE "gfx/pals/kobatto.pal"
-INCLUDE "gfx/pals/water_drop.pal"
+INCBIN "gfx/objects/regular/spearhead.gbcpal"
+INCBIN "gfx/objects/regular/appleby.gbcpal"
+INCBIN "gfx/objects/regular/kobatto.gbcpal"
+INCBIN "gfx/objects/regular/water_drop.gbcpal"
 
 ObjectGroup54:
 	db $00 ; GFX bank offset
@@ -1017,9 +1017,9 @@ ObjectGroup54:
 	dw DummyObjectData
 	dw NULL
 
-INCLUDE "gfx/pals/spearhead.pal"
+INCBIN "gfx/objects/regular/spearhead.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/doughnuteer.pal"
+INCBIN "gfx/objects/regular/doughnuteer.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
 
 ObjectGroup55:
@@ -1036,10 +1036,10 @@ ObjectGroup55:
 	dw BrrrBearData
 	dw NULL
 
-INCLUDE "gfx/pals/prince_froggy2.pal"
-INCLUDE "gfx/pals/para_goom.pal"
-INCLUDE "gfx/pals/zip_line.pal"
-INCLUDE "gfx/pals/brrr_bear.pal"
+INCBIN "gfx/objects/regular/prince_froggy.gbcpal"
+INCBIN "gfx/objects/regular/para_goom.gbcpal"
+INCBIN "gfx/objects/regular/zip_line.gbcpal"
+INCBIN "gfx/objects/regular/brrr_bear.gbcpal"
 
 ObjectGroup56:
 	db $04 ; GFX bank offset
@@ -1071,9 +1071,9 @@ ObjectGroup57:
 	dw DoughnuteerData
 	dw NULL
 
-INCLUDE "gfx/pals/stove.pal"
+INCBIN "gfx/objects/regular/stove.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/doughnuteer.pal"
+INCBIN "gfx/objects/regular/doughnuteer.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
 
 ObjectGroup58:
@@ -1090,10 +1090,10 @@ ObjectGroup58:
 	dw FireBotData
 	dw NULL
 
-INCLUDE "gfx/pals/stove.pal"
+INCBIN "gfx/objects/regular/stove.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/zombie.pal"
-INCLUDE "gfx/pals/fire_bot.pal"
+INCBIN "gfx/objects/regular/zombie.gbcpal"
+INCBIN "gfx/objects/regular/fire_bot.gbcpal"
 
 ObjectGroup59:
 	db $00 ; GFX bank offset
@@ -1110,10 +1110,10 @@ ObjectGroup59:
 	dw NobiiruRightData
 	dw NULL
 
-INCLUDE "gfx/pals/snake.pal"
+INCBIN "gfx/objects/regular/snake.gbcpal"
 INCLUDE "gfx/pals/orange_bird.pal"
-INCLUDE "gfx/pals/hebarii.pal"
-INCLUDE "gfx/pals/nobiiru.pal"
+INCBIN "gfx/objects/regular/hebarii.gbcpal"
+INCBIN "gfx/objects/regular/nobiiru.gbcpal"
 
 ObjectGroup60:
 	db $00 ; GFX bank offset
@@ -1129,10 +1129,10 @@ ObjectGroup60:
 	dw Barrel2Data
 	dw NULL
 
-INCLUDE "gfx/pals/haridama.pal"
+INCBIN "gfx/objects/regular/haridama.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/tadpole.pal"
-INCLUDE "gfx/pals/barrel.pal"
+INCBIN "gfx/objects/regular/tadpole.gbcpal"
+INCBIN "gfx/objects/regular/barrel.gbcpal"
 
 ObjectGroup61:
 	db $00 ; GFX bank offset
@@ -1148,10 +1148,10 @@ ObjectGroup61:
 	dw WaterDropData
 	dw NULL
 
-INCLUDE "gfx/pals/prince_froggy2.pal"
+INCBIN "gfx/objects/regular/prince_froggy.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/kobatto.pal"
-INCLUDE "gfx/pals/water_drop.pal"
+INCBIN "gfx/objects/regular/kobatto.gbcpal"
+INCBIN "gfx/objects/regular/water_drop.gbcpal"
 
 ObjectGroup62:
 	db $00 ; GFX bank offset
@@ -1169,9 +1169,9 @@ ObjectGroup62:
 	dw NULL
 
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/pneumo.pal"
-INCLUDE "gfx/pals/doughnuteer.pal"
-INCLUDE "gfx/pals/spark.pal"
+INCBIN "gfx/objects/regular/pneumo.gbcpal"
+INCBIN "gfx/objects/regular/doughnuteer.gbcpal"
+INCBIN "gfx/objects/regular/spark.gbcpal"
 
 ObjectGroup63:
 	db $00 ; GFX bank offset
@@ -1187,10 +1187,10 @@ ObjectGroup63:
 	dw BeamBotData
 	dw NULL
 
-INCLUDE "gfx/pals/spearhead.pal"
-INCLUDE "gfx/pals/pneumo.pal"
+INCBIN "gfx/objects/regular/spearhead.gbcpal"
+INCBIN "gfx/objects/regular/pneumo.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/beam_bot.pal"
+INCBIN "gfx/objects/regular/beam_bot.gbcpal"
 
 ObjectGroup64:
 	db $00 ; GFX bank offset
@@ -1207,8 +1207,8 @@ ObjectGroup64:
 	dw NULL
 
 INCLUDE "gfx/pals/sun.pal"
-INCLUDE "gfx/pals/spear_bot.pal"
-INCLUDE "gfx/pals/brrr_bear.pal"
+INCBIN "gfx/objects/regular/spear_bot.gbcpal"
+INCBIN "gfx/objects/regular/brrr_bear.gbcpal"
 
 ObjectGroup65:
 	db $00 ; GFX bank offset
@@ -1226,8 +1226,8 @@ ObjectGroup65:
 
 INCLUDE "gfx/pals/dummy.pal"
 INCLUDE "gfx/pals/orange_bird.pal"
-INCLUDE "gfx/pals/bubble.pal"
-INCLUDE "gfx/pals/barrel.pal"
+INCBIN "gfx/objects/regular/bubble.gbcpal"
+INCBIN "gfx/objects/regular/barrel.gbcpal"
 
 ObjectGroup66:
 	db $00 ; GFX bank offset
@@ -1243,10 +1243,10 @@ ObjectGroup66:
 	dw Barrel2Data
 	dw NULL
 
-INCLUDE "gfx/pals/prince_froggy2.pal"
-INCLUDE "gfx/pals/pneumo.pal"
-INCLUDE "gfx/pals/wall_crack.pal"
-INCLUDE "gfx/pals/barrel.pal"
+INCBIN "gfx/objects/regular/prince_froggy.gbcpal"
+INCBIN "gfx/objects/regular/pneumo.gbcpal"
+INCBIN "gfx/objects/regular/wall_crack.gbcpal"
+INCBIN "gfx/objects/regular/barrel.gbcpal"
 
 ObjectGroup67:
 	db $00 ; GFX bank offset
@@ -1262,10 +1262,10 @@ ObjectGroup67:
 	dw FireBotData
 	dw NULL
 
-INCLUDE "gfx/pals/snake.pal"
-INCLUDE "gfx/pals/para_goom.pal"
-INCLUDE "gfx/pals/fire.pal"
-INCLUDE "gfx/pals/fire_bot.pal"
+INCBIN "gfx/objects/regular/snake.gbcpal"
+INCBIN "gfx/objects/regular/para_goom.gbcpal"
+INCBIN "gfx/objects/regular/fire.gbcpal"
+INCBIN "gfx/objects/regular/fire_bot.gbcpal"
 
 ObjectGroup68:
 	db $00 ; GFX bank offset
@@ -1284,8 +1284,8 @@ ObjectGroup68:
 
 INCLUDE "gfx/pals/dummy.pal"
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/kobatto.pal"
-INCLUDE "gfx/pals/nobiiru.pal"
+INCBIN "gfx/objects/regular/kobatto.gbcpal"
+INCBIN "gfx/objects/regular/nobiiru.gbcpal"
 
 ObjectGroup69:
 	db $00 ; GFX bank offset
@@ -1301,10 +1301,10 @@ ObjectGroup69:
 	dw Barrel2Data
 	dw NULL
 
-INCLUDE "gfx/pals/snake.pal"
-INCLUDE "gfx/pals/appleby.pal"
-INCLUDE "gfx/pals/wall_crack.pal"
-INCLUDE "gfx/pals/barrel.pal"
+INCBIN "gfx/objects/regular/snake.gbcpal"
+INCBIN "gfx/objects/regular/appleby.gbcpal"
+INCBIN "gfx/objects/regular/wall_crack.gbcpal"
+INCBIN "gfx/objects/regular/barrel.gbcpal"
 
 ObjectGroup70:
 	db $04 ; GFX bank offset
@@ -1334,10 +1334,10 @@ ObjectGroup71:
 	dw FireBotData
 	dw NULL
 
-INCLUDE "gfx/pals/water_spark.pal"
+INCBIN "gfx/objects/regular/water_spark.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/spear_bot.pal"
-INCLUDE "gfx/pals/fire_bot.pal"
+INCBIN "gfx/objects/regular/spear_bot.gbcpal"
+INCBIN "gfx/objects/regular/fire_bot.gbcpal"
 
 ObjectGroup72:
 	db $00 ; GFX bank offset
@@ -1353,10 +1353,10 @@ ObjectGroup72:
 	dw SmallOctohonData
 	dw NULL
 
-INCLUDE "gfx/pals/haridama.pal"
+INCBIN "gfx/objects/regular/haridama.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/bubble.pal"
-INCLUDE "gfx/pals/octohon.pal"
+INCBIN "gfx/objects/regular/bubble.gbcpal"
+INCBIN "gfx/objects/regular/octohon.gbcpal"
 
 ObjectGroup73:
 	db $00 ; GFX bank offset
@@ -1372,10 +1372,10 @@ ObjectGroup73:
 	dw BigOctohonData
 	dw NULL
 
-INCLUDE "gfx/pals/haridama.pal"
+INCBIN "gfx/objects/regular/haridama.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/bubble.pal"
-INCLUDE "gfx/pals/octohon.pal"
+INCBIN "gfx/objects/regular/bubble.gbcpal"
+INCBIN "gfx/objects/regular/octohon.gbcpal"
 
 ObjectGroup74:
 	db $00 ; GFX bank offset
@@ -1391,10 +1391,10 @@ ObjectGroup74:
 	dw FireBotData
 	dw NULL
 
-INCLUDE "gfx/pals/prince_froggy2.pal"
+INCBIN "gfx/objects/regular/prince_froggy.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/hand2.pal"
-INCLUDE "gfx/pals/fire_bot.pal"
+INCLUDE "gfx/pals/hand_alt.pal"
+INCBIN "gfx/objects/regular/fire_bot.gbcpal"
 
 ObjectGroup75:
 	db $00 ; GFX bank offset
@@ -1411,10 +1411,10 @@ ObjectGroup75:
 	dw SparkVerticalData
 	dw NULL
 
-INCLUDE "gfx/pals/owl.pal"
+INCBIN "gfx/objects/regular/owl.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/spark.pal"
+INCBIN "gfx/objects/regular/spark.gbcpal"
 
 ObjectGroup76:
 	db $00 ; GFX bank offset
@@ -1432,8 +1432,8 @@ ObjectGroup76:
 
 INCLUDE "gfx/pals/dummy.pal"
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/rock.pal"
-INCLUDE "gfx/pals/brrr_bear.pal"
+INCBIN "gfx/objects/regular/rock.gbcpal"
+INCBIN "gfx/objects/regular/brrr_bear.gbcpal"
 
 ObjectGroup77:
 	db $00 ; GFX bank offset
@@ -1449,10 +1449,10 @@ ObjectGroup77:
 	dw FallingSnowSpawnerData
 	dw NULL
 
-INCLUDE "gfx/pals/spearhead.pal"
+INCBIN "gfx/objects/regular/spearhead.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/falling_snow.pal"
+INCBIN "gfx/objects/regular/falling_snow.gbcpal"
 
 ObjectGroup78:
 	db $00 ; GFX bank offset
@@ -1469,9 +1469,9 @@ ObjectGroup78:
 	dw NULL
 
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/appleby.pal"
+INCBIN "gfx/objects/regular/appleby.gbcpal"
 INCLUDE "gfx/pals/clear_gate.pal"
-INCLUDE "gfx/pals/barrel.pal"
+INCBIN "gfx/objects/regular/barrel.gbcpal"
 
 ObjectGroup79:
 	db $00 ; GFX bank offset
@@ -1487,10 +1487,10 @@ ObjectGroup79:
 	dw Barrel2Data
 	dw NULL
 
-INCLUDE "gfx/pals/silky.pal"
-INCLUDE "gfx/pals/appleby.pal"
+INCBIN "gfx/objects/regular/silky.gbcpal"
+INCBIN "gfx/objects/regular/appleby.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/barrel.pal"
+INCBIN "gfx/objects/regular/barrel.gbcpal"
 
 ObjectGroup80:
 	db $00 ; GFX bank offset
@@ -1504,8 +1504,8 @@ ObjectGroup80:
 	dw HammerBotData
 	dw NULL
 
-INCLUDE "gfx/pals/stove.pal"
-INCLUDE "gfx/pals/hammer_bot.pal"
+INCBIN "gfx/objects/regular/stove.gbcpal"
+INCBIN "gfx/objects/regular/hammer_bot.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
 INCLUDE "gfx/pals/dummy.pal"
 
@@ -1523,10 +1523,10 @@ ObjectGroup81:
 	dw FireBotData
 	dw NULL
 
-INCLUDE "gfx/pals/spearhead.pal"
-INCLUDE "gfx/pals/hammer_bot.pal"
-INCLUDE "gfx/pals/fire.pal"
-INCLUDE "gfx/pals/fire_bot.pal"
+INCBIN "gfx/objects/regular/spearhead.gbcpal"
+INCBIN "gfx/objects/regular/hammer_bot.gbcpal"
+INCBIN "gfx/objects/regular/fire.gbcpal"
+INCBIN "gfx/objects/regular/fire_bot.gbcpal"
 
 ObjectGroup82:
 	db $04 ; GFX bank offset
@@ -1557,10 +1557,10 @@ ObjectGroup83:
 	dw OmodonmekaData
 	dw NULL
 
-INCLUDE "gfx/pals/spearhead.pal"
+INCBIN "gfx/objects/regular/spearhead.gbcpal"
 INCLUDE "gfx/pals/webber1.pal"
-INCLUDE "gfx/pals/omodon.pal"
-INCLUDE "gfx/pals/omodonmeka.pal"
+INCBIN "gfx/objects/regular/omodon.gbcpal"
+INCBIN "gfx/objects/regular/omodonmeka.gbcpal"
 
 ObjectGroup84:
 	db $00 ; GFX bank offset
@@ -1576,10 +1576,10 @@ ObjectGroup84:
 	dw FireBotData
 	dw NULL
 
-INCLUDE "gfx/pals/snake.pal"
+INCBIN "gfx/objects/regular/snake.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/fire_bot.pal"
+INCBIN "gfx/objects/regular/fire_bot.gbcpal"
 
 ObjectGroup85:
 	db $00 ; GFX bank offset
@@ -1597,8 +1597,8 @@ ObjectGroup85:
 
 INCLUDE "gfx/pals/dummy.pal"
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/hebarii.pal"
-INCLUDE "gfx/pals/barrel.pal"
+INCBIN "gfx/objects/regular/hebarii.gbcpal"
+INCBIN "gfx/objects/regular/barrel.gbcpal"
 
 ObjectGroup86:
 	db $04 ; GFX bank offset
@@ -1644,9 +1644,9 @@ ObjectGroup88:
 	dw NULL
 
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/count_richtertoffen.pal"
+INCBIN "gfx/objects/regular/count_richtertoffen.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/barrel.pal"
+INCBIN "gfx/objects/regular/barrel.gbcpal"
 
 ObjectGroup89:
 	db $00 ; GFX bank offset
@@ -1663,9 +1663,9 @@ ObjectGroup89:
 	dw NULL
 
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/appleby.pal"
-INCLUDE "gfx/pals/omodon.pal"
-INCLUDE "gfx/pals/omodonmeka.pal"
+INCBIN "gfx/objects/regular/appleby.gbcpal"
+INCBIN "gfx/objects/regular/omodon.gbcpal"
+INCBIN "gfx/objects/regular/omodonmeka.gbcpal"
 
 ObjectGroup90:
 	db $00 ; GFX bank offset
@@ -1684,8 +1684,8 @@ ObjectGroup90:
 
 INCLUDE "gfx/pals/dummy.pal"
 INCLUDE "gfx/pals/orange_bird.pal"
-INCLUDE "gfx/pals/hebarii.pal"
-INCLUDE "gfx/pals/nobiiru.pal"
+INCBIN "gfx/objects/regular/hebarii.gbcpal"
+INCBIN "gfx/objects/regular/nobiiru.gbcpal"
 
 ObjectGroup91:
 	db $00 ; GFX bank offset
@@ -1699,8 +1699,8 @@ ObjectGroup91:
 	dw BlueBirdData
 	dw NULL
 
-INCLUDE "gfx/pals/spearhead.pal"
-INCLUDE "gfx/pals/blue_bird.pal"
+INCBIN "gfx/objects/regular/spearhead.gbcpal"
+INCBIN "gfx/objects/regular/bird.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
 INCLUDE "gfx/pals/dummy.pal"
 
@@ -1717,9 +1717,9 @@ ObjectGroup92:
 	dw DoughnuteerData
 	dw NULL
 
-INCLUDE "gfx/pals/silky.pal"
-INCLUDE "gfx/pals/blue_bird.pal"
-INCLUDE "gfx/pals/doughnuteer.pal"
+INCBIN "gfx/objects/regular/silky.gbcpal"
+INCBIN "gfx/objects/regular/bird.gbcpal"
+INCBIN "gfx/objects/regular/doughnuteer.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
 
 ObjectGroup93:
@@ -1736,10 +1736,10 @@ ObjectGroup93:
 	dw BrrrBearData
 	dw NULL
 
-INCLUDE "gfx/pals/silky.pal"
+INCBIN "gfx/objects/regular/silky.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/brrr_bear.pal"
+INCBIN "gfx/objects/regular/brrr_bear.gbcpal"
 
 ObjectGroup94:
 	db $00 ; GFX bank offset
@@ -1757,8 +1757,8 @@ ObjectGroup94:
 
 INCLUDE "gfx/pals/dummy.pal"
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/zombie.pal"
-INCLUDE "gfx/pals/brrr_bear.pal"
+INCBIN "gfx/objects/regular/zombie.gbcpal"
+INCBIN "gfx/objects/regular/brrr_bear.gbcpal"
 
 ObjectGroup95:
 	db $04 ; GFX bank offset
@@ -1793,9 +1793,9 @@ ObjectGroup96:
 	dw NULL
 
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/appleby.pal"
+INCBIN "gfx/objects/regular/appleby.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/spark.pal"
+INCBIN "gfx/objects/regular/spark.gbcpal"
 
 ObjectGroup97:
 	db $00 ; GFX bank offset
@@ -1812,10 +1812,10 @@ ObjectGroup97:
 	dw SeeingEyeDoorData
 	dw NULL
 
-INCLUDE "gfx/pals/mad_scienstein.pal"
+INCBIN "gfx/objects/regular/mad_scienstein.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/tadpole.pal"
-INCLUDE "gfx/pals/brrr_bear.pal"
+INCBIN "gfx/objects/regular/tadpole.gbcpal"
+INCBIN "gfx/objects/regular/brrr_bear.gbcpal"
 
 ObjectGroup98:
 	db $00 ; GFX bank offset
@@ -1831,10 +1831,10 @@ ObjectGroup98:
 	dw FireBotData
 	dw NULL
 
-INCLUDE "gfx/pals/silky.pal"
+INCBIN "gfx/objects/regular/silky.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/hebarii.pal"
-INCLUDE "gfx/pals/fire_bot.pal"
+INCBIN "gfx/objects/regular/hebarii.gbcpal"
+INCBIN "gfx/objects/regular/fire_bot.gbcpal"
 
 ObjectGroup99:
 	db $00 ; GFX bank offset
@@ -1848,7 +1848,7 @@ ObjectGroup99:
 	dw WebberData
 	dw NULL
 
-INCLUDE "gfx/pals/spearhead.pal"
+INCBIN "gfx/objects/regular/spearhead.gbcpal"
 INCLUDE "gfx/pals/webber2.pal"
 INCLUDE "gfx/pals/dummy.pal"
 INCLUDE "gfx/pals/dummy.pal"
@@ -1867,10 +1867,10 @@ ObjectGroup100:
 	dw BrrrBearData
 	dw NULL
 
-INCLUDE "gfx/pals/spearhead.pal"
+INCBIN "gfx/objects/regular/spearhead.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
 INCLUDE "gfx/pals/clear_gate.pal"
-INCLUDE "gfx/pals/brrr_bear.pal"
+INCBIN "gfx/objects/regular/brrr_bear.gbcpal"
 
 ObjectGroup101:
 	db $00 ; GFX bank offset
@@ -1888,9 +1888,9 @@ ObjectGroup101:
 	dw NULL
 
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/blue_bird.pal"
+INCBIN "gfx/objects/regular/bird.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/spark.pal"
+INCBIN "gfx/objects/regular/spark.gbcpal"
 
 ObjectGroup102:
 	db $00 ; GFX bank offset
@@ -1906,9 +1906,9 @@ ObjectGroup102:
 	dw ClearGate3Data
 	dw NULL
 
-INCLUDE "gfx/pals/prince_froggy2.pal"
-INCLUDE "gfx/pals/blue_bird.pal"
-INCLUDE "gfx/pals/zombie.pal"
+INCBIN "gfx/objects/regular/prince_froggy.gbcpal"
+INCBIN "gfx/objects/regular/bird.gbcpal"
+INCBIN "gfx/objects/regular/zombie.gbcpal"
 INCLUDE "gfx/pals/clear_gate.pal"
 
 ObjectGroup103:
@@ -1927,8 +1927,8 @@ ObjectGroup103:
 
 INCLUDE "gfx/pals/dummy.pal"
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/rock.pal"
-INCLUDE "gfx/pals/togeba.pal"
+INCBIN "gfx/objects/regular/rock.gbcpal"
+INCBIN "gfx/objects/regular/togeba.gbcpal"
 
 ObjectGroup104:
 	db $00 ; GFX bank offset
@@ -1945,9 +1945,9 @@ ObjectGroup104:
 	dw NULL
 
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/blue_bird.pal"
+INCBIN "gfx/objects/regular/bird.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/barrel.pal"
+INCBIN "gfx/objects/regular/barrel.gbcpal"
 
 ObjectGroup105:
 	db $00 ; GFX bank offset
@@ -1966,7 +1966,7 @@ ObjectGroup105:
 INCLUDE "gfx/pals/dummy.pal"
 INCLUDE "gfx/pals/dummy.pal"
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/beam_bot.pal"
+INCBIN "gfx/objects/regular/beam_bot.gbcpal"
 
 ObjectGroup106:
 	db $00 ; GFX bank offset
@@ -1983,8 +1983,8 @@ ObjectGroup106:
 	dw NULL
 
 INCLUDE "gfx/pals/moon.pal"
-INCLUDE "gfx/pals/spear_bot.pal"
-INCLUDE "gfx/pals/fire_bot.pal"
+INCBIN "gfx/objects/regular/spear_bot.gbcpal"
+INCBIN "gfx/objects/regular/fire_bot.gbcpal"
 
 ObjectGroup107:
 	db $00 ; GFX bank offset
@@ -2000,10 +2000,10 @@ ObjectGroup107:
 	dw BrrrBearData
 	dw NULL
 
-INCLUDE "gfx/pals/prince_froggy2.pal"
-INCLUDE "gfx/pals/para_goom.pal"
-INCLUDE "gfx/pals/hebarii.pal"
-INCLUDE "gfx/pals/brrr_bear.pal"
+INCBIN "gfx/objects/regular/prince_froggy.gbcpal"
+INCBIN "gfx/objects/regular/para_goom.gbcpal"
+INCBIN "gfx/objects/regular/hebarii.gbcpal"
+INCBIN "gfx/objects/regular/brrr_bear.gbcpal"
 
 ObjectGroup108:
 	db $00 ; GFX bank offset
@@ -2019,10 +2019,10 @@ ObjectGroup108:
 	dw TogebaData
 	dw NULL
 
-INCLUDE "gfx/pals/spearhead.pal"
-INCLUDE "gfx/pals/para_goom.pal"
-INCLUDE "gfx/pals/doughnuteer.pal"
-INCLUDE "gfx/pals/togeba.pal"
+INCBIN "gfx/objects/regular/spearhead.gbcpal"
+INCBIN "gfx/objects/regular/para_goom.gbcpal"
+INCBIN "gfx/objects/regular/doughnuteer.gbcpal"
+INCBIN "gfx/objects/regular/togeba.gbcpal"
 
 ObjectGroup109:
 	db $00 ; GFX bank offset
@@ -2040,8 +2040,8 @@ ObjectGroup109:
 
 INCLUDE "gfx/pals/dummy.pal"
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/spear_bot.pal"
-INCLUDE "gfx/pals/omodonmeka.pal"
+INCBIN "gfx/objects/regular/spear_bot.gbcpal"
+INCBIN "gfx/objects/regular/omodonmeka.gbcpal"
 
 ObjectGroup110:
 	db $00 ; GFX bank offset
@@ -2057,10 +2057,10 @@ ObjectGroup110:
 	dw FireBotData
 	dw NULL
 
-INCLUDE "gfx/pals/spearhead.pal"
-INCLUDE "gfx/pals/hammer_bot.pal"
+INCBIN "gfx/objects/regular/spearhead.gbcpal"
+INCBIN "gfx/objects/regular/hammer_bot.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/fire_bot.pal"
+INCBIN "gfx/objects/regular/fire_bot.gbcpal"
 
 ObjectGroup111:
 	db $00 ; GFX bank offset
@@ -2076,10 +2076,10 @@ ObjectGroup111:
 	dw FireBotData
 	dw NULL
 
-INCLUDE "gfx/pals/snake.pal"
-INCLUDE "gfx/pals/para_goom.pal"
+INCBIN "gfx/objects/regular/snake.gbcpal"
+INCBIN "gfx/objects/regular/para_goom.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/fire_bot.pal"
+INCBIN "gfx/objects/regular/fire_bot.gbcpal"
 
 ObjectGroup112:
 	db $00 ; GFX bank offset
@@ -2095,10 +2095,10 @@ ObjectGroup112:
 	dw Barrel2Data
 	dw NULL
 
-INCLUDE "gfx/pals/prince_froggy2.pal"
-INCLUDE "gfx/pals/pneumo.pal"
-INCLUDE "gfx/pals/wall_crack.pal"
-INCLUDE "gfx/pals/barrel.pal"
+INCBIN "gfx/objects/regular/prince_froggy.gbcpal"
+INCBIN "gfx/objects/regular/pneumo.gbcpal"
+INCBIN "gfx/objects/regular/wall_crack.gbcpal"
+INCBIN "gfx/objects/regular/barrel.gbcpal"
 
 ObjectGroup113:
 	db $00 ; GFX bank offset
@@ -2116,8 +2116,8 @@ ObjectGroup113:
 
 INCLUDE "gfx/pals/dummy.pal"
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/rock.pal"
-INCLUDE "gfx/pals/torch.pal"
+INCBIN "gfx/objects/regular/rock.gbcpal"
+INCBIN "gfx/objects/regular/torch.gbcpal"
 
 ObjectGroup114:
 	db $00 ; GFX bank offset
@@ -2132,9 +2132,9 @@ ObjectGroup114:
 	dw HebariiData
 	dw NULL
 
-INCLUDE "gfx/pals/stove.pal"
+INCBIN "gfx/objects/regular/stove.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/hebarii.pal"
+INCBIN "gfx/objects/regular/hebarii.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
 
 ObjectGroup115:
@@ -2150,9 +2150,9 @@ ObjectGroup115:
 	dw HebariiData
 	dw NULL
 
-INCLUDE "gfx/pals/spearhead.pal"
+INCBIN "gfx/objects/regular/spearhead.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/hebarii.pal"
+INCBIN "gfx/objects/regular/hebarii.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
 
 ObjectGroup116:
@@ -2172,7 +2172,7 @@ ObjectGroup116:
 INCLUDE "gfx/pals/dummy.pal"
 INCLUDE "gfx/pals/dummy.pal"
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/teruteru.pal"
+INCBIN "gfx/objects/regular/teruteru.gbcpal"
 
 ObjectGroup117:
 	db $00 ; GFX bank offset
@@ -2187,6 +2187,6 @@ ObjectGroup117:
 	dw NULL
 
 INCLUDE "gfx/pals/dummy.pal"
-INCLUDE "gfx/pals/para_goom.pal"
+INCBIN "gfx/objects/regular/para_goom.gbcpal"
 INCLUDE "gfx/pals/dummy.pal"
 INCLUDE "gfx/pals/dummy.pal"

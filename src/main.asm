@@ -96,8 +96,8 @@ WarioBallGfx::     INCBIN "gfx/wario/ball.2bpp"
 
 SECTION "Hidden Figure Gfx", ROMX
 
-HiddenFigure1Gfx:: INCBIN "gfx/enemies/hidden_figure1.2bpp"
-HiddenFigure2Gfx:: INCBIN "gfx/enemies/hidden_figure2.2bpp"
+HiddenFigure1Gfx:: INCBIN "gfx/objects/bosses/hidden_figure1.2bpp"
+HiddenFigure2Gfx:: INCBIN "gfx/objects/bosses/hidden_figure2.2bpp"
 
 Pals_db000::
 	rgb  1,  4,  9

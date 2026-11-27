@@ -24,6 +24,7 @@
 # converted image data
 *.1bpp
 *.2bpp
+*.gbcpal
 
 # converted text data
 src/text/en/*.tilemap

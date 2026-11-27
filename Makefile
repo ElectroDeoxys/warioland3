@@ -50,7 +50,7 @@ warioland3: $(rom) compare
 patch: $(patch)
 
 clean: tidy
-	find src/gfx \( -iname '*.1bpp' -o -iname '*.2bpp' -o -iname '*.rle' \) -delete
+	find src/gfx \( -iname '*.2bpp' -o -iname '*.gbcpal' -o -iname '*.rle' \) -delete
 	find src/text \( -iname '*.rle' \) -delete
 	find src/text/en \( -iname '*.tilemap' \) -delete
 	find src/text/jp \( -iname '*.tilemap' \) -delete
@@ -122,22 +122,22 @@ $(patch): $(patch_rom) $(rom) src/vc/warioland3.patch.template
 ### Compression exceptions for matching purposes
 
 src/gfx/overworld/overworld5.2bpp.rle: tools/compressor += --no-trailing-repeat
-src/gfx/enemies/prince_froggy.2bpp.rle: tools/compressor += --no-trailing-repeat
-src/gfx/enemies/webber.2bpp.rle: tools/compressor += --no-trailing-repeat
-src/gfx/enemies/count_richtertoffen.2bpp.rle: tools/compressor += --force-trailing-copy
-src/gfx/enemies/para_goom.2bpp.rle: tools/compressor += --no-trailing-repeat
-src/gfx/enemies/fire_bot.2bpp.rle: tools/compressor += --no-trailing-repeat
-src/gfx/enemies/togeba.2bpp.rle: tools/compressor += --force-trailing-repeat
-src/gfx/enemies/octohon.2bpp.rle: tools/compressor += --no-trailing-repeat
-src/gfx/enemies/anonster1.2bpp.rle: tools/compressor += --no-trailing-repeat
-src/gfx/enemies/wormwould1.2bpp.rle: tools/compressor += --force-trailing-copy
-src/gfx/enemies/anonster2.2bpp.rle: tools/compressor += --no-trailing-repeat
-src/gfx/enemies/scowler2.2bpp.rle: tools/compressor += --no-trailing-repeat
-src/gfx/enemies/muddee2.2bpp.rle: tools/compressor += --force-trailing-copy
-src/gfx/enemies/shoot2.2bpp.rle: tools/compressor += --no-trailing-repeat
-src/gfx/enemies/anonster3.2bpp.rle: tools/compressor += --no-trailing-repeat
-src/gfx/enemies/shoot3.2bpp.rle: tools/compressor += --no-trailing-repeat
-src/gfx/enemies/anonster4.2bpp.rle: tools/compressor += --no-trailing-repeat
+src/gfx/objects/bosses/anonster1.2bpp.rle: tools/compressor += --no-trailing-repeat
+src/gfx/objects/bosses/wormwould1.2bpp.rle: tools/compressor += --force-trailing-copy
+src/gfx/objects/bosses/anonster2.2bpp.rle: tools/compressor += --no-trailing-repeat
+src/gfx/objects/bosses/scowler2.2bpp.rle: tools/compressor += --no-trailing-repeat
+src/gfx/objects/bosses/muddee2.2bpp.rle: tools/compressor += --force-trailing-copy
+src/gfx/objects/bosses/shoot2.2bpp.rle: tools/compressor += --no-trailing-repeat
+src/gfx/objects/bosses/anonster3.2bpp.rle: tools/compressor += --no-trailing-repeat
+src/gfx/objects/bosses/shoot3.2bpp.rle: tools/compressor += --no-trailing-repeat
+src/gfx/objects/bosses/anonster4.2bpp.rle: tools/compressor += --no-trailing-repeat
+src/gfx/objects/regular/prince_froggy.2bpp.rle: tools/compressor += --no-trailing-repeat
+src/gfx/objects/regular/webber.2bpp.rle: tools/compressor += --no-trailing-repeat
+src/gfx/objects/regular/count_richtertoffen.2bpp.rle: tools/compressor += --force-trailing-copy
+src/gfx/objects/regular/para_goom.2bpp.rle: tools/compressor += --no-trailing-repeat
+src/gfx/objects/regular/fire_bot.2bpp.rle: tools/compressor += --no-trailing-repeat
+src/gfx/objects/regular/togeba.2bpp.rle: tools/compressor += --force-trailing-repeat
+src/gfx/objects/regular/octohon.2bpp.rle: tools/compressor += --no-trailing-repeat
 src/gfx/golf/golf.2bpp.rle: tools/compressor += --no-trailing-repeat
 src/gfx/golf/golf_lobby.2bpp.rle: tools/compressor += --no-trailing-repeat
 src/gfx/misc/action_help_objects1.2bpp.rle: tools/compressor += --force-trailing-repeat
@@ -162,10 +162,24 @@ src/data/levels/blocksets/blockset_attributes_20.bin.rle: tools/compressor += --
 src/data/levels/blocksets/blockset_attributes_50.bin.rle: tools/compressor += --force-trailing-copy
 src/data/levels/blocksets/blockset_attributes_52.bin.rle: tools/compressor += --force-trailing-copy
 
+### Level objects
+
+src/gfx/objects/regular/%.2bpp: tools/gfx += --interleave --png=$<
+src/gfx/objects/regular/%.2bpp: src/gfx/objects/regular/%.png src/gfx/objects/regular/%.gbcpal
+	$(RGBGFX) $(rgbgfx) --colors gbc:$(word 2,$^) -o $@ $<
+	tools/gfx $(tools/gfx) -o $@ $@
+
+src/gfx/objects/bosses/%.2bpp: tools/gfx += --interleave --png=$<
+src/gfx/objects/special/%.2bpp: tools/gfx += --interleave --png=$<
+
+### Level objects with special palettes
+
+src/gfx/objects/regular/small_leaf.gbcpal: tools/gbcpal += --switch-order
+src/gfx/objects/regular/unused_flower.gbcpal: tools/gbcpal += --switch-order
+
 ### Interleaved gfx
 
 src/gfx/cutscenes/%.2bpp: tools/gfx += --interleave --png=$<
-src/gfx/enemies/%.2bpp: tools/gfx += --interleave --png=$<
 src/gfx/golf/golf_flag.2bpp: tools/gfx += --interleave --png=$<
 src/gfx/golf/golf_hole_flag.2bpp: tools/gfx += --interleave --png=$<
 src/gfx/golf/unused_golf_flag.2bpp: tools/gfx += --interleave --png=$<
@@ -182,6 +196,10 @@ src/gfx/wario/%.2bpp: tools/gfx += --interleave --png=$<
 	$(RGBGFX) $(rgbgfx) -o $@ $<
 	$(if $(tools/gfx),\
 		tools/gfx $(tools/gfx) -o $@ $@)
+
+%.gbcpal: %.png
+	$(RGBGFX) -p $@ $<
+	tools/gbcpal $(tools/gbcpal) $< $@
 
 ### Golf holes
 # golf_patch is used to take care of some discrepancies between
